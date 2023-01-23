@@ -1,3 +1,5 @@
+What is SANDY
+=============
 SANDY is a python package that can read, write and perform a set of operations on nuclear data files in ENDF-6 format.
 Its primary objective &mdash; as it was originally conceived &mdash; was to produce perturbed nuclear data files containing sampled parameters that 
 represent the information stored in the evaluated nuclear data covariances.
@@ -16,3 +18,12 @@ sandy  <YOUR_ENDF6_FILE>  --samples  100
 ```
 
 Learn more about [How to Use].
+
+
+What is SANDY for?
+==================
+
+What problem does SANDY solve?
+==============================
+
+
