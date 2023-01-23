@@ -1,6 +1,6 @@
 
 1. <a href="#what">What is SANDY?</a>
-1. <a href="#purpose">What is SANDY For?</a>
+1. <a href="#purpose">What is SANDY for?</a>
 1. <a href="#problem">What problem does SANDY solve?</a>
 
 <a name="what" />
