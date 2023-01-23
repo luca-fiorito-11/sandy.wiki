@@ -51,7 +51,7 @@ The reaction number (``MT``)
 Each ``MF`` section is divided in further subsections identified by the reaction number ``MT`` (up to 3 digits) that uniquely defines a reaction type.
 A list of the most common ``MT`` numbers for incident neutron reactions follows:
 
-| MF     | description                                                        |
+| MT     | description                                                        |
 |--------|-------------------------------------------------------------------:|
 |   1   | total cross section                                                 |
 |   2   | elastic scattering cross section                                    |
