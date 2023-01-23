@@ -12,7 +12,7 @@ In the course of the years the development of SANDY exceeded its original goal a
 The codes still maintains its characteristic feature of producing random perturbed nuclear data files from command line as
 
 ```python 
-sandy  <<YOUR_ENDF6_FILE>  --samples  100
+sandy  <YOUR_ENDF6_FILE>  --samples  100
 ```
 
 Learn more about [How to Use].
