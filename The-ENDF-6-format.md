@@ -34,7 +34,7 @@ Amongst the several ``MF`` numbers, SANDY can read and write the following secti
 
 The ``ENDF-6`` format also allows dedicated ``MF`` sections for the storage of evaluated nuclear data uncertainties and covariance matrices.
 These evaluated data reflect the information coming from the measurements &mdash; e.g., systematic errors, machine resolution, ... &mdash; and are fine-tuned from the inference of practical reactor applications.
-The covariance ``MF`` sections processable by SANDY are
+The covariance ``MF`` sections processable (only parsing is implemented) by SANDY are:
 
 | MF     | description                                                        |
 |--------|-------------------------------------------------------------------:|
